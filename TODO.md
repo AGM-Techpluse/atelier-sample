@@ -1,0 +1,9 @@
+# Élan Atelier — ToDo
+
+- [x] Home / Landing Page: Full-screen immersive hero section with a dynamic video-background or slow-fading image slider. Interactive featured gallery preview with magnetic hover effects. Brief artist statement and quick statistics/accolades.
+- [x] Portfolio / Galleries Page: Categorized filterable grid (Editorial, Portrait, Architecture, Landscape) with a masonry or staggered asymmetrical layout. Lightbox modal popup with high-res image zoom and smooth transition effects.
+- [x] About Me Page: Editorial split-screen layout featuring the photographer's story, philosophy, and behind-the-scenes imagery. Interactive timeline or experience counter.
+- [x] Services & Pricing Page: Elegant pricing tier cards (Editorial, Commercial, Private Sessions) with hover elevation effects and clear feature lists. Custom booking inquiry call-to-action.
+- [x] Client Testimonials & Press Page: Sophisticated testimonial slider featuring real client quotes, star ratings, and brand logos. Press features or publication grids.
+- [x] Contact & Booking Page: Interactive, minimalist contact form with real-time input validation, date-picker for shoot inquiries, and social media integration.
+- [x] Technical and responsive foundation: Semantic HTML5 structure with proper ARIA labels for accessibility. Clean, modular CSS3 architecture organized with custom properties/variables. Vanilla JavaScript or lightweight libraries (like GSAP/Locomotive Scroll) for fluid, jank-free luxury animations. Fast loading times with optimized image loading strategies (lazy loading). Fully responsive across mobile, tablet, desktop, and ultra-wide screens with fluid typography and touch-friendly galleries. Placeholder or dynamic integration of high-resolution architectural, portrait, and editorial photography sourced directly via URLs from Unsplash and Pexels.
